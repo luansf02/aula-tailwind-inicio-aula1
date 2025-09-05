@@ -1,0 +1,3 @@
+@tailwind base; /*Estilos básicos (normalize/reset)*/
+@tailwind components; /*Componentes utilitárias*/
+@tailwind utilities; /*Classes utilitárias*/
